@@ -34,5 +34,5 @@ app.post("/create-payment-intent", async (req, res) => {
 });
 
 // Render utilisera PORT automatiquement
-const port = process.env.PORT || 4242;
+const port = process.env.PORT || 10000;
 app.listen(port, () => console.log("Serveur Stripe lancé sur port " + port));
